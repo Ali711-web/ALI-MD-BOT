@@ -1,1 +1,69 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALI MD BOT</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;
+ background:#07110e;color:white;
+ font-family:Arial,sans-serif;
+ display:flex;justify-content:center;align-items:center;
+ padding:20px;
+}
+.card{
+ width:100%;max-width:390px;
+ background:#10221b;border:1px solid #24563e;
+ border-radius:22px;padding:28px 22px;
+ text-align:center;
+ box-shadow:0 0 35px #00a85a22;
+}
+.logo{font-size:55px}
+h1{color:#20d879;margin:12px 0 5px}
+.sub{color:#a8c4b5;font-size:13px}
+.line{height:1px;background:#28513d;margin:24px 0}
+h3{font-size:18px}
+input{
+ width:100%;padding:15px;margin:12px 0;
+ border:1px solid #397653;border-radius:10px;
+ background:#07110e;color:white;font-size:16px;
+}
+button{
+ width:100%;padding:15px;border:0;
+ border-radius:10px;background:#16c66b;
+ color:#06150d;font-weight:bold;font-size:16px;
+}
+.note{color:#9cb5a7;font-size:12px;line-height:1.6}
+footer{margin-top:25px;color:#80a08e;font-size:12px}
+</style>
+</head>
+<body>
+<div class="card">
+ <div class="logo">🤖</div>
+ <h1>ALI MD BOT</h1>
+ <div class="sub">WHATSAPP BOT PORTAL</div>
+ <div class="line"></div>
+ <h3>Welcome to ALI MD BOT</h3>
+ <p class="sub">Your public bot website</p>
+ <input type="text" placeholder="Enter your name" id="username">
+ <button onclick="demo()">Get Started</button>
+ <p class="note" id="message">
+  This is a demo website. No WhatsApp account
+  or private pairing information is collected.
+ </p>
+ <footer>Created by ALI 711 © 2026</footer>
+</div>
+<script>
+function demo(){
+ let name=document.getElementById("username").value.trim();
+ document.getElementById("message").textContent=
+ name ? "Welcome "+name+"! ALI MD BOT demo is working."
+ : "Please enter your name first.";
+}
+</script>
+</body>
+</html>
+
