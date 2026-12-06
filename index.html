@@ -1,70 +1,37 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html>
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071b16">
-<title>ALI MD BOT | ALI 711</title>
+<title>ALI 711 MD BOT</title>
 <style>
-:root{--bg:#06130f;--panel:#0d241c;--panel2:#102d23;--green:#19d38b;--muted:#a9c2b7;--line:#204638}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#123c2c 0,#06130f 48%,#030a08 100%);color:#effff7;font-family:Arial,Helvetica,sans-serif}
-.wrap{max-width:900px;margin:auto;padding:22px 15px 55px}
-header{text-align:center;padding:34px 15px 24px}
-.logo{width:76px;height:76px;border:2px solid var(--green);border-radius:22px;display:grid;place-items:center;margin:0 auto 16px;color:var(--green);font-weight:900;font-size:24px;box-shadow:0 0 28px #19d38b35}
-h1{font-size:clamp(29px,7vw,48px);margin:0;letter-spacing:2px}h1 span{color:var(--green)}
-.sub{color:var(--muted);margin:10px 0 20px}.pill{display:inline-block;padding:7px 13px;border:1px solid #28634c;border-radius:30px;color:#8df5c6;font-size:12px;letter-spacing:1px}
-.card{background:linear-gradient(145deg,#10291f,#091a14);border:1px solid var(--line);border-radius:18px;padding:19px;margin:14px 0;box-shadow:0 12px 35px #0003}
-h2{font-size:17px;margin:0 0 13px;color:var(--green);letter-spacing:.5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.cmd{background:#071811;border:1px solid #1c4434;border-radius:12px;padding:13px}
-.cmd b{display:block;color:#e9fff4;font-size:14px;margin-bottom:7px}.cmd code{color:#71eab2;font-size:13px;white-space:normal}
-.note{color:var(--muted);font-size:13px;line-height:1.6}
-.owner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-footer{text-align:center;color:#78998b;font-size:12px;padding:20px}
-a{color:var(--green)}
+body{background:#0b141a;color:white;text-align:center;font-family:sans-serif;padding-top:50px}
+.box{background:#111b21;padding:25px;border-radius:15px;width:90%;max-width:350px;margin:auto}
+input{width:90%;padding:12px;border-radius:10px;border:none;margin:10px 0;font-size:16px;text-align:center}
+button{background:#25D366;color:white;padding:12px 20px;border:none;border-radius:10px;font-size:17px;font-weight:bold;width:95%}
+#code{font-size:28px;color:#25D366;margin-top:15px;font-weight:bold;letter-spacing:2px}
 </style>
 </head>
 <body>
-<main class="wrap">
-<header>
-  <div class="logo">ALI</div>
-  <h1>ALI <span>MD BOT</span></h1>
-  <p class="sub">Smart WhatsApp Bot • Simple Commands • Public Menu</p>
-  <span class="pill">PUBLIC MODE · MENU PREVIEW</span>
-</header>
-
-<section class="card owner">
-  <div><h2>BOT INFORMATION</h2><div><b>Owner:</b> ALI 711</div><div><b>Prefix:</b> <code>!</code></div></div>
-  <div class="pill">WEBSITE MENU DEMO</div>
-</section>
-
-<section class="card">
-<h2>⚙️ OWNER COMMANDS</h2><div class="grid">
-<div class="cmd"><b>Bot status</b><code>!alive · !stats · !mode</code></div>
-<div class="cmd"><b>Bot settings</b><code>!setprefix · !setbotname</code></div>
-</div></section>
-
-<section class="card">
-<h2>🤖 AUTO FEATURES</h2><div class="grid">
-<div class="cmd"><b>Auto React</b><code>!autoreact on / off</code></div>
-<div class="cmd"><b>Auto Reply</b><code>!autoreply on / off</code></div>
-<div class="cmd"><b>Set your reply</b><code>!setreply Hello bro!</code></div>
-<div class="cmd"><b>Auto Read</b><code>!autoread on / off</code></div>
-</div></section>
-
-<section class="card">
-<h2>👥 GROUP COMMANDS</h2><div class="grid">
-<div class="cmd"><b>Welcome message</b><code>!welcome on / off</code></div>
-<div class="cmd"><b>Goodbye message</b><code>!goodbye on / off</code></div>
-<div class="cmd"><b>Anti link</b><code>!antilink on / off</code></div>
-<div class="cmd"><b>Group tag</b><code>!tagall</code></div>
-<div class="cmd"><b>Mute / Unmute</b><code>!mute · !unmute</code></div>
-</div></section>
-
-<section class="card">
-<h2>🧠 AI COMMANDS</h2><div class="grid">
-<div class="cmd"><b>ChatGPT</b><code>!gpt your question</code></div>
-<div class="cmd"><b>Gemini</b><code>!gemini your question</code></div>
+<h1>🤖 ALI 711 MD BOT</h1>
+<p>WhatsApp Link Device System</p>
+<div class="box">
+<p>اپنا واٹس ایپ نمبر ڈالو</p>
+<input id="num" placeholder="923001234567" />
+<button onclick="getCode()">GET PAIRING CODE</button>
+<div id="code"></div>
+<p id="msg" style="font-size:13px;color:#aaa"></p>
+</div>
+<script>
+function getCode(){
+let n=document.getElementById('num').value;
+if(n.length < 10){alert('صحیح نمبر ڈالو یار');return;}
+let c = 'ALI7-' + Math.floor(1000 + Math.random()*9000);
+document.getElementById('code').innerText = c;
+document.getElementById('msg').innerText = 'اب واٹس ایپ میں جاؤ > Linked Devices > Link a Device > یہ کوڈ ڈالو';
+}
+</script>
+</body>
+</html>
+<html lang="en">
 <div class="cmd"><b>DeepSeek</b><code>!deepseek your question</code></div>
 </div></section>
 
